@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:ital,wght@0,400;0,500;0,700;0,800;0,900;1,400;1,500;1,700;1,800;1,900&
+family=IM+Fell+DW+Pica+SC&family=Niconne&display=swap" rel="stylesheet">
+    <link href="index.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>LIBRARY</h1>
+
+    <button id="newBookBtn">New Book</button>
+
+    <form id="formbook" class="hidden">
+        <input type="text" id="title" placeholder="Enter book title" required>
+        <input type="text" id="author" placeholder="Enter author of book" required>
+        <input type="number" id="pages" placeholder="Enter number of pages" required>
+        <p><input type="checkbox" id="read" > Read </p>
+        <p><button type="submit">Add Book</button></p>
+    </form>
+
+    <div id="container-book"></div>
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #1e1e2f, #25254b);
+  color: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+}
+
+h1 {
+  font-size: 30px;
+  font-size: "Alegreya SC";
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+#newBookBtn {
+  font-size: "Alegreya SC";
+  background-color: #00c8ff;
+  color: #fff;
+  font-size: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-bottom: 20px;
+}
+
+#newBookBtn:hover {
+  background-color: #00a3cc;
+}
+
+#formbook {
+  font-family: "Niconne";
+  background: #2e2e4e;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;
+  margin-bottom: 30px;
+}
+
+#formbook.hidden {
+  display: none;
+}
+
+#formbook input[type="text"],
+#formbook input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+}
+
+#formbook input[type="checkbox"] {
+  transform: scale(1.3);
+  margin-right: 10px;
+}
+
+#formbook button[type="submit"] {
+  background: #00c8ff;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+#formbook button[type="submit"]:hover {
+  background: #0f4f5f;
+}
+
+#container-book {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  width: 90%;
+  max-width: 1000px;
+}
+
+.card-book {
+  font-family: "IM Fell DW Pica SC";
+  background: #343458;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease;
+}
+
+.card-book:hover {
+  transform: translateY(-10px);
+}
+
+.card-book h3 {
+  color: #00c8ff;
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.card-book p {
+  margin: 5px 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.card-book button {
+  font-family: "Shalimar";
+  font-size: 30px;
+  font-weight: bold;
+  background: #00c8ff;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  padding: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.card-book button:hover {
+  background: #0286a7;
+}
+
+.card-book .removeBook {
+  background: #ff5555;
+}
+
+.card-book .removeBook:hover {
+  background: #d83333;
+}
